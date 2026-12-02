@@ -1,5 +1,4 @@
-# Social-Media-Engagement-Analysis
-# 📊 Social Media Engagement Analysis 
+# 📊 Social Media Engagement Analysis & Interactive Power BI Dashboard
 
 ### Turning Social Media Data into Meaningful Business Insights
 
@@ -76,28 +75,81 @@ The Power BI report is organized into five interactive pages:
 | 04 | Campaign & Content Analysis | Campaign performance, brand contribution and product engagement |
 | 05 | Key Insights & Recommendations | Important findings, engagement trends and actionable recommendations |
 
+## 🎨 Dashboard Design & Layout
+
+The dashboard follows a consistent dark-themed design to provide a clean, professional, and visually appealing experience.
+
+| Design Element | Specification |
+|---|---|
+| Dashboard Canvas | `#0B0E2D` |
+| Sidebar Background | `#141C52` |
+| Chart Background | `#141C52` |
+| Page Orientation | Landscape |
+| Aspect Ratio | 16:9 |
+| Design Theme | Dark, modern, and professional |
+| Navigation | Side navigation panel |
+| Visual Elements | KPI cards, charts, slicers, and interactive filters |
+
+The same colour theme and layout are maintained across all five pages to ensure visual consistency and easy navigation.
+
+## 📊 Dashboard Pages
+
+The dashboard consists of five interactive pages:
+
+### 1. Social Media Overview
+- Overall engagement performance.
+- Monthly engagement trends.
+- Post distribution.
+- Engagement patterns based on posting time and day.
+
+### 2. Platform Performance
+- Comparison of engagement across platforms.
+- Likes, shares, and comments analysis.
+- Platform-wise engagement contribution.
+- Platform performance trends over time.
+
+### 3. Audience & Sentiment Analysis
+- Positive, negative, and neutral sentiment distribution.
+- Emotion analysis.
+- Engagement by topic category.
+- Location-based engagement analysis.
+
+### 4. Campaign & Content Analysis
+- Campaign-wise engagement performance.
+- Campaign phase analysis.
+- Brand performance.
+- Top-performing products and content.
+
+### 5. Key Insights & Recommendations
+- Important trends identified from the analysis.
+- High-performing platforms and content categories.
+- Effective posting time analysis.
+- Key findings and actionable recommendations.
+
 ## 💡 Key Insights
 
-The dashboard helps uncover important patterns and business insights, such as:
+The dashboard helps identify:
 
-- **Platform Performance:** Identifies which social media platforms generate higher engagement and audience interactions.
-- **Engagement Trends:** Highlights changes in engagement over time and identifies periods of higher activity.
-- **Audience Sentiment:** Examines positive, negative and neutral audience responses.
-- **Posting Patterns:** Identifies days and time slots associated with higher average engagement.
-- **Campaign Effectiveness:** Compares campaigns and their different phases based on engagement.
-- **Content Performance:** Highlights brands, products and content categories that attract more audience interactions.
-- **Engagement Levels:** Identifies the distribution of low, medium and high-engagement posts.
+- Which social media platforms generate higher engagement.
+- Which content categories attract more audience interactions.
+- How audience sentiment is distributed.
+- Which campaigns and brands perform better.
+- How engagement changes over time.
+- Which posting times and days show better engagement.
+- The distribution of posts across different engagement levels.
+
+*The actual findings and rankings depend on the analysis of the dataset.*
 
 ## 🚀 Recommendations
 
-Based on the analysis, the following strategies can help improve social media performance:
+Based on the dashboard findings, businesses can consider the following actions:
 
-1. **Platform Optimization:** Focus marketing efforts on platforms that demonstrate higher audience engagement.
-2. **Posting Time Optimization:** Schedule content during time slots that show better average engagement.
-3. **Content Strategy:** Create more content around topics and categories that attract higher audience interactions.
-4. **Audience Engagement:** Monitor negative feedback and develop strategies to improve audience experience.
-5. **Campaign Improvement:** Evaluate campaign performance regularly and optimize future marketing activities.
-6. **Consistent Posting:** Maintain a regular content schedule and monitor engagement trends over time.
+1. **Focus on High-Performing Platforms:** Give more attention to platforms that generate better audience engagement.
+2. **Optimize Posting Schedules:** Publish content during time slots that show higher average engagement.
+3. **Create Relevant Content:** Focus on content categories that attract more interactions.
+4. **Improve Audience Engagement:** Monitor comments and sentiment to better understand audience feedback.
+5. **Evaluate Campaign Performance:** Identify successful campaigns and use their results to improve future campaigns.
+6. **Monitor Engagement Trends:** Regularly analyse engagement metrics to identify changes in audience behaviour.
 
 ## 🔮 Future Enhancements
 
@@ -109,6 +161,30 @@ This project can be further developed with additional analytical features:
 - **Real-Time Monitoring:** Integrate social media APIs to track engagement using updated data.
 - **Advanced Performance Analysis:** Develop deeper comparisons between audience demographics, content types and marketing campaigns.
 - **Automated Reporting:** Generate scheduled performance reports for easier monitoring and decision-making.
+
+  ## ⚠️ Project Limitations
+
+- The analysis is based on the available dataset and its recorded information.
+- The results may not represent the performance of every social media platform or all audience groups.
+- The accuracy of insights depends on the quality and completeness of the dataset.
+- The dashboard currently analyses prepared dataset records rather than continuously updated live social media data.
+- Sentiment analysis depends on the sentiment labels and scores available in the dataset.
+- The project identifies engagement patterns, but these patterns alone cannot establish the exact reasons behind audience behaviour.
+
+## 📚 Key Skills Gained
+
+Through this project, I gained practical experience in:
+
+- Data cleaning and preprocessing using Microsoft Excel.
+- Handling missing values and duplicate records.
+- Data transformation using Power Query.
+- Creating calculated columns and DAX measures.
+- Developing KPIs and analytical metrics.
+- Designing interactive dashboards in Power BI.
+- Selecting suitable visualizations for different types of analysis.
+- Analysing trends, patterns, and relationships in data.
+- Presenting findings through meaningful insights and recommendations.
+
 
 ## 🏁 Conclusion
 
