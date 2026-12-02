@@ -138,8 +138,6 @@ The dashboard helps identify:
 - Which posting times and days show better engagement.
 - The distribution of posts across different engagement levels.
 
-*The actual findings and rankings depend on the analysis of the dataset.*
-
 ## 🚀 Recommendations
 
 Based on the dashboard findings, businesses can consider the following actions:
